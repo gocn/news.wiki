@@ -2,17 +2,17 @@
 -------------
 ```
 1. 从以下网址中选择5个技术文章，整理成文
+
     1.1. https://www.tuicool.com/topics/11080084
     1.2. https://www.reddit.com/r/golang/
     1.3. http://www.rightrelevance.com/search/articles?view=trending&orderBy=relevance&query=go%20programming%20language&days=2&taccount=goprogrram
     1.4. https://toutiao.io/
     1.5. http://119.28.128.247:49999/news
-2. 查重 -> https://github.com/songjiayang/gocntool
-3. 发送到`微信新闻小组`,进行review
-4. 发布到`gocn.vip`, 获取地址， 添加`GoCN归档`
-5. 发布GitHub
-6. 发到微信群方便转发其他群
-7. 发布微博
+
+2. 发送到`微信新闻小组`,进行review
+3. 发布到`gocn.io`, 获取地址， 添加`GoCN归档`
+4. 发到微信群方便转发其他群
+5. 发布微博
 ```
 备注：
 > 收集=> 查重 => Review(新闻小组) => GoCN => Github => 社群(QQ|Wechat) => Weibo
