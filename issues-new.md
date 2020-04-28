@@ -1,5 +1,6 @@
 新闻发布流程
 -------------
+```
 1. 从以下网址中选择5个技术文章，整理成文
     1.1. https://www.tuicool.com/topics/11080084
     1.2. https://www.reddit.com/r/golang/
@@ -10,11 +11,13 @@
 3. 发布到`gocn.io`, 获取地址， 添加`GoCN归档`
 4. 发到微信群方便转发其他群
 5. 发布微博
+```
 
 **收集=> 查重 => Review(新闻小组) => GoCN => Github => 社群(QQ|Wechat) => Weibo**
 
 格式如下：
 ------------
+```
 GoCN 每日新闻 (2020-04-27)
 
 编号+.+空格+标题+空格+链接地址 （5条）
@@ -24,9 +27,11 @@ GoCN 每日新闻 (2020-04-27)
 订阅新闻: http://tinyletter.com/gocn
 招聘专区: https://gocn.vip/jobs
 GoCN 归档：https://gocn.vip/topics/{{TODO}}
+```
 
 新闻实例
 -------------
+```
 GoCN每日新闻(2019-03-26)
 
 1. Dave Cheney - Absolute Unit (Test) : https://www.youtube.com/watch?v=UKe5sX1dZ0k
@@ -41,6 +46,7 @@ GoCN每日新闻(2019-03-26)
 订阅新闻: http://tinyletter.com/gocn
 招聘专区: https://gocn.vip/jobs
 GoCN归档: https://gocn.vip/question/3221
+```
 
 备注：发布GitHub时，格式需要处理一下
 GoCN每日新闻(2019-03-26) => ## GoCN每日新闻(2019-03-26)
@@ -51,6 +57,7 @@ GoCN归档 => * GoCN归档 (或 - GoCN归档)
 
 Github 实例
 --------------
+```
 ## GoCN每日新闻(2019-03-26)
 
 1. Dave Cheney - Absolute Unit (Test) : https://www.youtube.com/watch?v=UKe5sX1dZ0k
@@ -65,3 +72,4 @@ Github 实例
 - 订阅新闻: http://tinyletter.com/gocn
 - 招聘专区: https://gocn.vip/jobs
 - GoCN归档: https://gocn.vip/question/3221
+```
