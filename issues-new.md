@@ -25,6 +25,7 @@ graph TD
 6. 你喜欢的各种来源(个人博客/微信公众号 etc...)
 
 > 如果文章为纯转载（不包含翻译），应选择原文作为发布内容而不是转载地址
+> 选择 Go 相关的，其次 k8s，docker ，微服务相关等。尽量不要内容太简单太入门，比如《如何使用 channel》
 
 每日新闻格式
 ------------
@@ -45,8 +46,15 @@ GoCN 归档：https://gocn.vip/topics/{{TODO}}
 > 新闻条数：5
 > 需要修改的部分：标题日期、编辑、归档
 
-新闻实例
--------------
+### 新闻发布方式
+
+1. 打开 [https://gocn.vip/topics/new](https://gocn.vip/topics/new)
+2. 编写新闻内容
+3. 点击上方“发布”按钮    ![](https://user-images.githubusercontent.com/363344/201042821-c4db0273-d7ef-44bd-a7b6-43e4e5f00512.png)
+4. 选择对应分区“每日新闻”    ![](https://user-images.githubusercontent.com/363344/201042518-a4fb1a43-d626-4013-aee0-b08370d251d3.png)
+
+### 新闻实例
+
 ```
 GoCN每日新闻(2019-03-26)
 
@@ -71,8 +79,8 @@ GoCN归档: https://gocn.vip/question/3221
 > 招聘专区 => * 招聘专区 (或 - 招聘专区)\
 > GoCN归档 => * GoCN归档 (或 - GoCN归档)
 
-Github 实例
---------------
+### Github 实例
+
 ```
 ## GoCN每日新闻(2019-03-26)
 
