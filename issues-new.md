@@ -21,6 +21,8 @@ graph TD
 2. [开发者头条](https://toutiao.io)
 3. [rightrelevance](https://www.rightrelevance.com/search/articles?view=trending&orderBy=relevance&query=go%20programming%20language&days=2&taccount=goprogrram)
 4. [小黑的聚合](http://119.28.128.247:49999/news)
+5. [Medium](https://medium.com/tag/golang/latest)
+6. 你喜欢的各种来源(个人博客/微信公众号 etc...)
 
 每日新闻格式
 ------------
